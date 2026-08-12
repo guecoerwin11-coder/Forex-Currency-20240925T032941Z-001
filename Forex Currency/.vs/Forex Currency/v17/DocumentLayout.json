@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\muega\\Downloads\\Forex Currency-20240925T032941Z-001\\Forex Currency\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8AA9A20C-0AC2-4C65-9217-B8466E02CD53}|Forex Currency\\Forex Currency.vbproj|c:\\users\\muega\\downloads\\forex currency-20240925t032941z-001\\forex currency\\forex currency\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{8AA9A20C-0AC2-4C65-9217-B8466E02CD53}|Forex Currency\\Forex Currency.vbproj|solutionrelative:forex currency\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AA9A20C-0AC2-4C65-9217-B8466E02CD53}|Forex Currency\\Forex Currency.vbproj|C:\\Users\\muega\\Downloads\\Forex Currency-20240925T032941Z-001\\Forex Currency\\forex currency\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{8AA9A20C-0AC2-4C65-9217-B8466E02CD53}|Forex Currency\\Forex Currency.vbproj|solutionrelative:forex currency\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\muega\\Downloads\\Forex Currency-20240925T032941Z-001\\Forex Currency\\Forex Currency\\Form1.vb",
+              "RelativeDocumentMoniker": "Forex Currency\\Form1.vb",
+              "ToolTip": "C:\\Users\\muega\\Downloads\\Forex Currency-20240925T032941Z-001\\Forex Currency\\Forex Currency\\Form1.vb",
+              "RelativeToolTip": "Forex Currency\\Form1.vb",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowDUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-09-15T23:43:21.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\muega\\Downloads\\Forex Currency-20240925T032941Z-001\\Forex Currency\\Forex Currency\\Form1.vb",
+              "RelativeDocumentMoniker": "Forex Currency\\Form1.vb",
+              "ToolTip": "C:\\Users\\muega\\Downloads\\Forex Currency-20240925T032941Z-001\\Forex Currency\\Forex Currency\\Form1.vb [Design]",
+              "RelativeToolTip": "Forex Currency\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-09-15T23:42:12.713Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

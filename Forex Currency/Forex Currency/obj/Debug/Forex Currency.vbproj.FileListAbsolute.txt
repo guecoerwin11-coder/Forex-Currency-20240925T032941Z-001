@@ -1,0 +1,12 @@
+C:\Users\CL2 PC29\Desktop\Muega Erwin 2C\Forex Currency\Forex Currency\bin\Debug\Forex Currency.exe.config
+C:\Users\CL2 PC29\Desktop\Muega Erwin 2C\Forex Currency\Forex Currency\bin\Debug\Forex Currency.exe
+C:\Users\CL2 PC29\Desktop\Muega Erwin 2C\Forex Currency\Forex Currency\bin\Debug\Forex Currency.pdb
+C:\Users\CL2 PC29\Desktop\Muega Erwin 2C\Forex Currency\Forex Currency\bin\Debug\Forex Currency.xml
+C:\Users\CL2 PC29\Desktop\Muega Erwin 2C\Forex Currency\Forex Currency\obj\Debug\Forex Currency.vbproj.AssemblyReference.cache
+C:\Users\CL2 PC29\Desktop\Muega Erwin 2C\Forex Currency\Forex Currency\obj\Debug\Forex_Currency.Form1.resources
+C:\Users\CL2 PC29\Desktop\Muega Erwin 2C\Forex Currency\Forex Currency\obj\Debug\Forex_Currency.Resources.resources
+C:\Users\CL2 PC29\Desktop\Muega Erwin 2C\Forex Currency\Forex Currency\obj\Debug\Forex Currency.vbproj.GenerateResource.cache
+C:\Users\CL2 PC29\Desktop\Muega Erwin 2C\Forex Currency\Forex Currency\obj\Debug\Forex Currency.vbproj.CoreCompileInputs.cache
+C:\Users\CL2 PC29\Desktop\Muega Erwin 2C\Forex Currency\Forex Currency\obj\Debug\Forex Currency.exe
+C:\Users\CL2 PC29\Desktop\Muega Erwin 2C\Forex Currency\Forex Currency\obj\Debug\Forex Currency.xml
+C:\Users\CL2 PC29\Desktop\Muega Erwin 2C\Forex Currency\Forex Currency\obj\Debug\Forex Currency.pdb
